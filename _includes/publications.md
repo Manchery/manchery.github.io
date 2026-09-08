@@ -13,6 +13,22 @@
 
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/pub/techreport2026_sspace/thumbnail.png" class="teaser teaser-cover img-fluid z-depth-1">
+    <abbr class="badge">Tech Report</abbr>
+  </div>
+  <div class="col-sm-9 highlight" style="position: relative;padding-right: 15px;padding-left: 20px;padding-top: 5px;padding-bottom: 5px;">
+    <div class="title"><a href="https://mirros.ai/report/s-space.pdf" target="_blank">S-Space: Exploring Spatial Workspace in Multimodal Models</a></div>
+    <div class="author">MirroS Team</div>
+    <div class="periodical"><em>Tehcnical report, 2026.</em></div>
+    <div class="links">
+      <a href="https://mirros.ai/blog/s-space" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Interactive Blog</a>
+      <a href="https://github.com/MirroS-Lab/S-Space/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-row">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/pub/techreport2026_codeasworld/thumbnail.png" class="teaser teaser-cover img-fluid z-depth-1">
     <abbr class="badge">Tech Report</abbr>
   </div>

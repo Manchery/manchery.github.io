@@ -1,5 +1,6 @@
 ## News
 
+- **[Sept. 2026]** 🔥 We release a [technical report](https://mirros.ai/report/s-space.pdf) on spatial understanding and reasoning mechanism inside multimodal models! Explore the [blog](https://mirros.ai/blog/representing-physical-world) with interactive demos!
 - **[Aug. 2026]** 🔥 We release a [technical report](https://mirros.ai/report/code-as-world.pdf) on code representing of the physical world! Explore the [blog](https://mirros.ai/blog/representing-physical-world) for our boarder insights!
 - **[Aug. 2026]** 🔥 We release a [technical report](https://arxiv.org/abs/2608.16859) on agentic evaluation of world models through harness! Explore the [blog](https://mirros.ai/blog/harnesseval) for our boarder insights!
 - **[Aug. 2026]** 🔥 Excited to annouce [MirroS](https://mirros.ai), our startup on a mission of physical RSI! Explore the [blog](https://mirros.ai/research/building-physical-rsi-beyond-the-known-world) for our insights!
