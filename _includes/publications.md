@@ -13,16 +13,39 @@
 
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/pub/techreport2026_agentgarten/thumbnail.jpg" alt="AgentGarten: Code Worlds for Evolving Agents" class="teaser teaser-cover img-fluid z-depth-1">
+    <abbr class="badge">Tech Report</abbr>
+  </div>
+  <div class="col-sm-9 highlight" style="position: relative;padding-right: 15px;padding-left: 20px;padding-top: 5px;padding-bottom: 5px;">
+    <div class="title"><a href="https://arxiv.org/abs/2610.12374" target="_blank" rel="noopener noreferrer">AgentGarten: Code Worlds for Evolving Agents</a></div>
+    <div class="author">MirroS Team: Jiawei Chi, Shangchen Miao, Zhiyuan Shi, Kailu Wu, Hanyang Wang, Weiliang Chen, Qiyu Dai, Chengyang Li, Jinshan Ren, Jun Gao, Mingsheng Long, Yueqi Duan, Jiangran Lyu, <strong>Jialong Wu</strong># <i>(Co-Project Lead)</i>, Fangfu Liu#</div>
+    <div class="periodical"><em>Technical report, 2026.</em></div>
+    <div class="links">
+      <a href="https://mirros-lab.github.io/agent-garten/" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Project Page</a>
+      <a href="https://arxiv.org/abs/2610.12374" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">arXiv</a>
+      <a href="https://github.com/MirroS-Lab/AgentGarten" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Code</a>
+      <a href="https://mirros.ai/blog/worlds-for-evolving-agents" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Blog</a>
+      <a href="https://x.com/MirroS_ai/status/2108225911837597987" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Video</a>
+      <a href="https://x.com/MirroS_ai/status/2108225911837597987" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Twitter/X</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-row">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/pub/techreport2026_sspace/thumbnail.png" class="teaser teaser-cover img-fluid z-depth-1">
     <abbr class="badge">Tech Report</abbr>
   </div>
   <div class="col-sm-9 highlight" style="position: relative;padding-right: 15px;padding-left: 20px;padding-top: 5px;padding-bottom: 5px;">
     <div class="title"><a href="https://mirros.ai/report/s-space.pdf" target="_blank">S-Space: Exploring Spatial Workspace in Multimodal Models</a></div>
-    <div class="author">MirroS Team</div>
+    <div class="author">MirroS Team: Zhiyuan Shi*, Xiang Li*, Xingzhuo Guo*, Shangchen Miao, Weiliang Chen, Qiyu Dai, Jinshan Ren, Jiangran Lyu, Fangfu Liu, Mingsheng Long, <strong>Jialong Wu</strong>#</div>
     <div class="periodical"><em>Tehcnical report, 2026.</em></div>
     <div class="links">
       <a href="https://mirros.ai/blog/s-space" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Interactive Blog</a>
+      <a href="https://arxiv.org/abs/2610.13527" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">arXiv</a>
       <a href="https://github.com/MirroS-Lab/S-Space/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
+      <a href="https://x.com/MirroS_ai/status/2097505281618104354" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Video</a>
+      <a href="https://x.com/MirroS_ai/status/2097505281618104354" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Twitter/X</a>
     </div>
   </div>
 </div>
@@ -474,7 +497,7 @@
 </div>
 
 </li>
-<div class="pub-note"><em>* Equal Contribution, # Corresponding Author<span class="pub-note-sep">, </span><span class="pub-note-highlight">Highlight</span></em></div>
+<div class="pub-note"><em>* Equal Contribution, # Corresponding Author or Project Lead<span class="pub-note-sep">, </span><span class="pub-note-highlight">Highlight</span></em></div>
 
 </ol>
 </div>

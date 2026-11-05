@@ -96,4 +96,8 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications.filter-selected .pub-row.has-highlight { display: flex; }
 
+@media screen and (max-width: 480px) {
+  .publications.filter-selected .pub-row.has-highlight { display: block; }
+}
+
 .publications.filter-selected .highlight { background-color: transparent; }
