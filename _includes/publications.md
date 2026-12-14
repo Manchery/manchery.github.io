@@ -13,6 +13,26 @@
 
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <img src="assets/pub/techreport2026_embodiverse/thumbnail.jpg" alt="Robotic embodiments and tasks in EmbodiVerse" class="teaser teaser-cover img-fluid z-depth-1">
+    <abbr class="badge">Tech Report</abbr>
+  </div>
+  <div class="col-sm-9 highlight" style="position: relative;padding-right: 15px;padding-left: 20px;padding-top: 5px;padding-bottom: 5px;">
+    <div class="title"><a href="https://arxiv.org/abs/2612.04362" target="_blank" rel="noopener noreferrer">EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</a></div>
+    <div class="author">Chengyang Li*, Bai Xu*, Chi Su*, Anqi Li, …, Pieter Abbeel, <strong>Jialong Wu</strong>, Fangfu Liu, Jiangran Lyu</div>
+    <div class="periodical"><em>Technical report, 2026.</em></div>
+    <div class="links">
+      <a href="https://embodiverse.github.io/" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Project Page</a>
+      <a href="https://arxiv.org/abs/2612.04362" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">arXiv</a>
+      <a href="https://github.com/MirroS-Lab/EmbodiVerse" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Code</a>
+      <a href="https://huggingface.co/datasets/MirroS-Lab/EmbodiVerse" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Dataset</a>
+      <a href="https://x.com/JiangranLyu/status/2128547867459760520" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Video</a>
+      <a href="https://x.com/JiangranLyu/status/2128547867459760520" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">Twitter/X</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-row">
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/pub/techreport2026_agentgarten/thumbnail.jpg" alt="AgentGarten: Code Worlds for Evolving Agents" class="teaser teaser-cover img-fluid z-depth-1">
     <abbr class="badge">Tech Report</abbr>
   </div>
