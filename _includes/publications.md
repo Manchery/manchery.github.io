@@ -54,12 +54,12 @@
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/pub/techreport2026_sspace/thumbnail.png" class="teaser teaser-cover img-fluid z-depth-1">
-    <abbr class="badge">Tech Report</abbr>
+    <abbr class="badge">ICLR</abbr>
   </div>
   <div class="col-sm-9 highlight" style="position: relative;padding-right: 15px;padding-left: 20px;padding-top: 5px;padding-bottom: 5px;">
     <div class="title"><a href="https://mirros.ai/report/s-space.pdf" target="_blank">S-Space: Exploring Spatial Workspace in Multimodal Models</a></div>
     <div class="author">MirroS Team: Zhiyuan Shi*, Xiang Li*, Xingzhuo Guo*, Shangchen Miao, Weiliang Chen, Qiyu Dai, Jinshan Ren, Jiangran Lyu, Fangfu Liu, Mingsheng Long, <strong>Jialong Wu</strong>#</div>
-    <div class="periodical"><em>Tehcnical report, 2026.</em></div>
+    <div class="periodical"><em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027.</em></div>
     <div class="links">
       <a href="https://mirros.ai/blog/s-space" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Interactive Blog</a>
       <a href="https://arxiv.org/abs/2610.13527" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer" style="font-size:12px;">arXiv</a>
@@ -129,12 +129,12 @@
 <div class="pub-row">
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/pub/arxiv2026_timevista/thumbnail.png" class="teaser img-fluid z-depth-1">
-    <abbr class="badge">arXiv</abbr>
+    <abbr class="badge">ICLR</abbr>
   </div>
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;padding-top: 5px;padding-bottom: 5px;">
     <div class="title"><a href="https://arxiv.org/abs/2606.16173" target="_blank">TimeVista: Exploring and Exploiting Vision-Language Models as Judges for Time Series Forecasting</a></div>
     <div class="author">Zhi Chen*, Yuxuan Wang*, <strong>Jialong Wu</strong>#, Yong Liu, Haoran Zhang, Xingjian Su, Jianmin Wang, Mingsheng Long#</div>
-    <div class="periodical"><em>arXiv preprint, 2026.</em></div>
+    <div class="periodical"><em>International Conference on Learning Representations (<strong>ICLR</strong>), 2027.</em></div>
     <div class="links">
       <a href="https://arxiv.org/abs/2606.16173" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv</a>
     </div>
